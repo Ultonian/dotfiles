@@ -7,16 +7,22 @@ two-tone text) + lsd / bat / fzf / zoxide / yazi / btop / lazygit / git-delta.
 ## New machine
 
 ```bash
-git clone git@github.com:Ultonian/dotfiles.git ~/src/dotfiles
+git clone https://github.com/Ultonian/dotfiles.git ~/src/dotfiles
 cd ~/src/dotfiles
-./bootstrap.sh     # packages, coprs, starship, fisher, yazi flavors (needs sudo)
 ./install.sh       # symlinks configs into ~/.config and ~/.gitconfig
+./bootstrap.sh     # packages, coprs, starship, fisher, yazi flavors (needs sudo)
 ```
 
 ## Existing machine
 
 ```bash
 cd ~/src/dotfiles && git pull && ./install.sh
+```
+
+Machine that already has the packages but not the repo yet:
+
+```bash
+git clone https://github.com/Ultonian/dotfiles.git ~/src/dotfiles && ~/src/dotfiles/install.sh
 ```
 
 `install.sh` is idempotent. Anything it replaces is kept beside the link as `*.bak-YYYYMMDD`.
