@@ -1,0 +1,44 @@
+# dotfiles
+
+Terminal setup shared across my Fedora machines (Framework 16, Framework Desktop, Framework 12):
+Ghostty (Modus Vivendi, opaque, title bar on) + fish + starship Catppuccin powerline (Latte palette,
+two-tone text) + lsd / bat / fzf / zoxide / yazi / btop / lazygit / git-delta.
+
+## New machine
+
+```bash
+git clone git@github.com:Ultonian/dotfiles.git ~/src/dotfiles
+cd ~/src/dotfiles
+./bootstrap.sh     # packages, coprs, starship, fisher, yazi flavors (needs sudo)
+./install.sh       # symlinks configs into ~/.config and ~/.gitconfig
+```
+
+## Existing machine
+
+```bash
+cd ~/src/dotfiles && git pull && ./install.sh
+```
+
+`install.sh` is idempotent. Anything it replaces is kept beside the link as `*.bak-YYYYMMDD`.
+Edit the files through the symlinks (or in the repo), then commit and push.
+
+## Layout
+
+| Repo path | Links to |
+|---|---|
+| `config/ghostty/config` | `~/.config/ghostty/config` |
+| `config/fish/config.fish`, `config/fish/fish_plugins` | `~/.config/fish/` |
+| `config/starship.toml` | `~/.config/starship.toml` |
+| `config/yazi/theme.toml`, `config/yazi/package.toml` | `~/.config/yazi/` |
+| `config/btop/btop.conf`, `config/btop/themes/*.theme` | `~/.config/btop/` |
+| `gitconfig` | `~/.gitconfig` |
+
+Not tracked on purpose: `~/.config/fish/{functions,conf.d,fish_variables}` (fisher regenerates them),
+`~/.gitconfig-ultonian` (per-project identity pulled in by an `includeIf`).
+
+## Notes
+
+- Ghostty: `ghostty +validate-config` checks the config. `global:` keybinds (quick terminal) make GNOME
+  show a one-time shortcut-permission dialog; approve it once or it reappears on every reload.
+- Starship icons render without a Nerd Font because Ghostty bundles Symbols Nerd Font as fallback.
+- `background-blur` does nothing on GNOME.

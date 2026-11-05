@@ -1,0 +1,29 @@
+theme = Modus Vivendi
+font-family = JetBrains Mono
+font-size = 12
+font-feature = calt, liga
+adjust-cell-height = 10%
+background-opacity = 1
+window-padding-x = 12
+window-padding-y = 8
+window-padding-balance = true
+gtk-titlebar = true
+adw-toolbar-style = flat
+cursor-style = bar
+cursor-style-blink = true
+mouse-hide-while-typing = true
+copy-on-select = both
+clipboard-paste-protection = true
+scrollback-limit-bytes = 100000000
+shell-integration = fish
+shell-integration-features = cursor,sudo,title
+command = /usr/bin/fish --login --interactive
+keybind = global:ctrl+backquote=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-size = 40%
+keybind = ctrl+shift+enter=new_split:right
+keybind = ctrl+shift+d=new_split:down
+keybind = ctrl+shift+h=goto_split:left
+keybind = ctrl+shift+l=goto_split:right
+keybind = ctrl+shift+k=goto_split:up
+keybind = ctrl+shift+j=goto_split:down
