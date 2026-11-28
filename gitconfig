@@ -6,8 +6,6 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
-[includeIf "gitdir:~/src/jevjava/"]
-	path = ~/.gitconfig-ultonian
 [core]
 	pager = delta
 [interactive]
@@ -19,3 +17,6 @@
 	syntax-theme = Catppuccin Mocha
 [merge]
 	conflictStyle = zdiff3
+# Machine-specific settings (identity, per-project includeIf rules). Not tracked; skipped if absent.
+[include]
+	path = ~/.gitconfig.local

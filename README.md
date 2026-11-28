@@ -40,7 +40,7 @@ Edit the files through the symlinks (or in the repo), then commit and push.
 | `gitconfig` | `~/.gitconfig` |
 
 Not tracked on purpose: `~/.config/fish/{functions,conf.d,fish_variables}` (fisher regenerates them),
-`~/.gitconfig-ultonian` (per-project identity pulled in by an `includeIf`).
+`~/.gitconfig.local` (name, email and any per-project `includeIf` rules; the tracked `gitconfig` includes it if it exists).
 
 ## Notes
 
