@@ -48,3 +48,10 @@ Not tracked on purpose: `~/.config/fish/{functions,conf.d,fish_variables}` (fish
   show a one-time shortcut-permission dialog; approve it once or it reappears on every reload.
 - Starship icons render without a Nerd Font because Ghostty bundles Symbols Nerd Font as fallback.
 - `background-blur` does nothing on GNOME.
+
+## Credits and license
+
+My own files are under the [MIT license](LICENSE). Bundled third-party pieces keep their upstream licenses:
+
+- `config/btop/themes/catppuccin_*.theme` come from [catppuccin/btop](https://github.com/catppuccin/btop) (MIT).
+- `config/starship.toml` is based on the Catppuccin Powerline preset from [starship](https://starship.rs/presets/catppuccin-powerline) (ISC).

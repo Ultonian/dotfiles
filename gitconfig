@@ -6,8 +6,8 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
-[includeIf "gitdir:/home/mlmartin/src/jevjava/"]
-	path = /home/mlmartin/.gitconfig-ultonian
+[includeIf "gitdir:~/src/jevjava/"]
+	path = ~/.gitconfig-ultonian
 [core]
 	pager = delta
 [interactive]
