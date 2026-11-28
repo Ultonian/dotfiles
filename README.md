@@ -4,6 +4,20 @@ Terminal setup shared across my Fedora machines (Framework 16, Framework Desktop
 Ghostty (Modus Vivendi, opaque, title bar on) + fish + starship Catppuccin powerline (Latte palette,
 two-tone text) + lsd / bat / fzf / zoxide / yazi / btop / lazygit / git-delta.
 
+## Screenshots
+
+Fish with the starship prompt, fastfetch greeting and `lsd` listing:
+
+![fish shell with starship prompt, fastfetch and lsd](screenshots/shell.png)
+
+| yazi | btop |
+|---|---|
+| ![yazi file manager previewing config.fish](screenshots/yazi.png) | ![btop system monitor](screenshots/btop.png) |
+
+| lazygit | git-delta (side by side) |
+|---|---|
+| ![lazygit showing the repo](screenshots/lazygit.png) | ![git diff rendered by delta](screenshots/delta.png) |
+
 ## New machine
 
 ```bash
