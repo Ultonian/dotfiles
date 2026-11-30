@@ -4,6 +4,8 @@ if status is-interactive
     set -gx BAT_THEME "Catppuccin Mocha"
     set -g fish_greeting
     command -q fastfetch; and fastfetch
+    # zoxide <= 0.9.8 reads $__fish_data_dir/functions/cd.fish, which fish 4.x no longer ships
+    functions -q __zoxide_cd_internal; or functions --copy cd __zoxide_cd_internal
     command -q zoxide; and zoxide init fish | source
     starship init fish | source
     alias ls 'lsd --group-dirs first'
